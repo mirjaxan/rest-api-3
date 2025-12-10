@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+env/
+venv/
+ENV/
+.venv/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+static/
+
+# VS Code
+.vscode/
+
+# Pycharm
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+
+# Testing
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Django migrations cache
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# Local settings
+local_settings.py
+
+# Environment variables
+*.env
+.env.*
+.env
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
